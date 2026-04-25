@@ -1,11 +1,10 @@
 ## annexctl — cybersecurity
 
 >focused on cybersecurity, systems, networking and Linux.
-
+>
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/5d33b6b7-1580-4984-a8fd-a5cc38027bba" width="700"/>
-
 <br><br>
 
 I prefer staying close to the system,<br>
